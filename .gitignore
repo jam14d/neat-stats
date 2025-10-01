@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Streamlit cache
+.streamlit/
+**/.streamlit/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Scraped content 
+content/handbook/*.md
+content/handbook/index.json
+
+# Logs and temp
+*.log
+*.tmp
